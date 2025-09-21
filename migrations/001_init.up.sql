@@ -1,7 +1,7 @@
 CREATE TABLE reddit_data (
-    id UUID PRIMARY KEY,
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
     link TEXT NOT NULL,
-    scraped BOOLEAN NOT NULL DEFAULT FALSE,
+    scraped INTEGER NOT NULL DEFAULT 0,
     scraping_problem_debug TEXT DEFAULT NULL,
-    data JSON
+    data TEXT
 );
